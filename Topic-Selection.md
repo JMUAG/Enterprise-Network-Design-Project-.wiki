@@ -3,4 +3,4 @@ This here is where my two top topic ideas as of Fall 22, Week 1. The first optio
 ## [Option 1](https://github.com/JMUAG/CCC-410ITS-05/wiki/Topic-1)
 
 
-## Option 2      
+## [Option 2](https://github.com/JMUAG/CCC-410ITS-05/wiki/Topic-2)      
