@@ -1,0 +1,2 @@
+# Logging and Management Infrastructure
+ >I plan on developing and establishing a logging system more user-friendly than zeek. This logging system will not only allow for large quantities of essential data located in the network to be accounted for at an optimal rate, but it will also allow for the data to be illustrated in a
