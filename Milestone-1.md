@@ -5,15 +5,13 @@ Network Design Project
 Week 1 - Establish a Scope & Environment
 
 * vcenter/esxi/active directory setup (will use vcenter02)
-* create a range control service user and a set of "test range users" in AD.
-* development workstation
-* pyvmomi
-* django
+* establish a scope for IPs and networks
+* IP Table Creation
 
-Week 2 - Django AD integration
+Week 2 and 3 - GNS3 Development
 
-* Login to Django using AD credentials and AD security group
+* Utilization of GNS3 to create a network design mapping of the two campuses
 
-Week 3 and 4 - Django pyvmomi integration
+Week 4 - OSPF and BGP Security
 
-* On a Django page, list the VMs that the test user has access to.
+* Writeup on multiple OPSF and BGP vulnerabilities that will be necessary for implementation
