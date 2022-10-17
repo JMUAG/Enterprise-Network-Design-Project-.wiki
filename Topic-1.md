@@ -11,11 +11,13 @@ This project will allow me to exercise different facets of network design, syste
 * Development of a network topology (utilization of GNS3 or Cisco Packet Tracer) including:
    * Burlington Campus
    * Dublin Campus
+   * Montreal Campus
    * Leahy Center for Digital Investigation
 * VLAN Implementation
 * BGP Implementation
 * OSPF Implementation & Authentication
 * TCP/IP Security along with VPN Implementation
+* Organizational Unit
 * Development of a hierarchal structure involving
    * Major Departments & Department Directors
    * Class Professors
