@@ -14,6 +14,18 @@
 <img width="603" alt="Screen Shot 2022-10-21 at 4 12 47 AM" src="https://user-images.githubusercontent.com/17182175/197147111-bc6e7ab0-b863-456e-9dcf-b75c3e9fafb9.png">
 
 ## Phase 2: International
+* Begin implementation of Montreal, Canada configs
+* Begin implementation of Dublin, Ireland configs
+* Implement the necessary VLANs on the muti-layer switches (Student, Professor, Admin)
+* Implement the respective IP Addresses associated with each VLAN
+* Make the necessary Ethernet connections either Access or Trunk depending on the instance
+* Establish multilayer switches for the Montreal and Dublin Campuses
+* Implement the necessary VLANs for these campuses (Student, Professor, Admin)
+* Implement the respective IP Addresses associated with each VLAN
+* Establish necessary PCs to test VLAN Configuration is successful (Student, Professor, Admin)
+
+<img width="486" alt="Screen Shot 2022-10-21 at 2 27 52 PM" src="https://user-images.githubusercontent.com/17182175/197264652-47974c34-b2f5-4c5f-aa1f-ccbad9ae5808.png">
+
 
 ## Phase 3: OSPF
 
