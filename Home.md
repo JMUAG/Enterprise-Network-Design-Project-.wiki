@@ -3,4 +3,6 @@
 ## [Topic Selection](https://github.com/JMUAG/CCC-410ITS-05/wiki/Topic-Selection)
 This here is where my two top topic ideas as of Fall 22, Week 1. The first option is going to be the front runner for my capstone due to the fact that I am passionate in creating a networking backbone and building upon it by utilizing facets of system administration and cybersecurity. The second option is going to be more of a backup if the initialization process of option 1 fails to succeed.
 
+## [Design Project 1 - Milestone](https://github.com/JMUAG/CCC-410ITS-05/wiki/Milestone-1)
+
 ## [Project Board 01](https://github.com/users/JMUAG/projects/1/views/2)
