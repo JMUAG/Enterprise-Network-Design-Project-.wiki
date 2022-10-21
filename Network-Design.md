@@ -45,6 +45,21 @@
 
 ## Phase 4: BGP
 [BGP Routing Implementation](https://github.com/JMUAG/CCC-410ITS-05/wiki/BGP-Implementation)
+* Set your default routes on your OSPF instances to send it towards where the majority of traffic is entertained
+* Broadcast the implemented networks on the ISP/Internet Router
+* Announce the neighbor router connections on the ISP/Internet Router
+* Repeat the above configuration steps for Border Routers 
+* Make sure to redistribute the OSPF instances on each instance!!
+
+<img width="294" alt="Screen Shot 2022-10-21 at 3 02 09 PM" src="https://user-images.githubusercontent.com/17182175/197270358-4c6d14e0-135f-45c1-b00a-b6cd1bf89f02.png">
+
+<img width="565" alt="Screen Shot 2022-10-21 at 3 07 49 PM" src="https://user-images.githubusercontent.com/17182175/197271259-54eb47f8-0be5-4000-ae47-c5a0a4a91c64.png">
+
+<img width="1091" alt="Screen Shot 2022-10-21 at 3 05 04 PM" src="https://user-images.githubusercontent.com/17182175/197270974-55aceca6-dfa0-4c2b-9306-da7e8dea143f.png">
+
+<img width="569" alt="Screen Shot 2022-10-21 at 3 09 12 PM" src="https://user-images.githubusercontent.com/17182175/197271447-8a2624b7-4c9b-438f-b6f4-f438ddf12cf0.png">
+
+
 
 ## Essential Syntax:
 * Sh vlan-switch br - shows you a table of all documented VMs on said routing device
