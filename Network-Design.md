@@ -2,7 +2,8 @@
 ### Base the network topology off of the real-world interface
 * Setup an IP Table for the necessary networks
 * Begin Burlington, VT configs
-* Implement the necessary vlans on the three muti-layer switches (Division was only implemented on Central due to the fact that all of the * Division Heads have offices in this region of campus)
+* Implement the necessary vlans on the three muti-layer switches (Division was only implemented on Central due to the fact that all of the Division Heads have offices in this region of campus)
+  * [VLAN Configs](https://github.com/JMUAG/CCC-410ITS-05/wiki/VLAN-Configuration)
 * Make the necessary Ethernet connections either Access or Trunk depending on the instance
 * Establish necessary PCs to test VLAN Configuration is successful
 * Establish a Router for the FinneyQuad Student Dormitories
