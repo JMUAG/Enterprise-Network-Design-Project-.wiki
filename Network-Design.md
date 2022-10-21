@@ -12,6 +12,12 @@
 
 <img width="603" alt="Screen Shot 2022-10-21 at 4 12 47 AM" src="https://user-images.githubusercontent.com/17182175/197147111-bc6e7ab0-b863-456e-9dcf-b75c3e9fafb9.png">
 
+## Phase 2: International
+
+## Phase 3: OSPF
+
+## Phase 4: BGP
+
 ## Essential Syntax:
 * Sh vlan-switch br - shows you a table of all documented VMs on said routing device
 * Switchport mode (trunk/access) - alters the type of VLAN configuration on the device 
