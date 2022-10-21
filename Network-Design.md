@@ -28,8 +28,23 @@
 
 
 ## Phase 3: OSPF
+[OSPF Routing Implementation](https://github.com/JMUAG/CCC-410ITS-05/wiki/OSPF-Routing-Implementation)
+* Initiate IP Routing on all Core and Distribution Routers / Multilayer switches
+* Establish an instance of OSPF on all routing devices
+  * Vermont - Instance 1
+  * Montreal - Instance 2
+  * Dublin - Instance 3
+* Broadcast the network address(es) that are currently implemented on the routing device
+* Test network configurations on End Devices
+
+<img width="314" alt="Screen Shot 2022-10-21 at 2 49 17 PM" src="https://user-images.githubusercontent.com/17182175/197268407-91cddb81-6e53-41af-99cc-e22d12b07cf2.png">
+<img width="298" alt="Screen Shot 2022-10-21 at 2 50 41 PM" src="https://user-images.githubusercontent.com/17182175/197268686-bdf5b519-f2c9-4d1a-96c0-db12671ff769.png">
+<img width="280" alt="Screen Shot 2022-10-21 at 2 50 49 PM" src="https://user-images.githubusercontent.com/17182175/197268701-054e5c98-abb5-49ee-a895-185c6e7e4391.png">
+
+
 
 ## Phase 4: BGP
+[BGP Routing Implementation](https://github.com/JMUAG/CCC-410ITS-05/wiki/BGP-Implementation)
 
 ## Essential Syntax:
 * Sh vlan-switch br - shows you a table of all documented VMs on said routing device
