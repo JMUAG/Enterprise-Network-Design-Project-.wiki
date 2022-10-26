@@ -10,4 +10,4 @@ This here is where my two top topic ideas as of Fall 22, Week 1. The first optio
 
 ## [Project Board 01](https://github.com/users/JMUAG/projects/1/views/2)
 
-## [Project Board 01](https://github.com/users/JMUAG/projects/3/views/1)
+## [Project Board 02](https://github.com/users/JMUAG/projects/3/views/1)
