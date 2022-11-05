@@ -5,6 +5,7 @@
 ## Week 1 - GNS3 Server Implementation
 * Research on Iso Images available for GNS3 DHCP deployment
 * DHCP Implementation for Champlain Campus End Devices
+  * [DHCP](https://github.com/JMUAG/CCC-410ITS-05/wiki/DHCP-Config)
 * Potential NAT Masquerading 
 
 ## Week 2 - GNS3 Deeper Dive / Expansion
