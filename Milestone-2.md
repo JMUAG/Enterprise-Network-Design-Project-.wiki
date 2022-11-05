@@ -7,6 +7,7 @@
 * DHCP Implementation for Champlain Campus End Devices
   * [DHCP](https://github.com/JMUAG/CCC-410ITS-05/wiki/DHCP-Config)
 * Potential NAT Masquerading 
+  * [NAT Masquerading](https://github.com/JMUAG/CCC-410ITS-05/wiki/NAT-Masquerading)
 
 ## Week 2 - GNS3 Deeper Dive / Expansion
 * Expanded illustration of Champlain Campus networks
