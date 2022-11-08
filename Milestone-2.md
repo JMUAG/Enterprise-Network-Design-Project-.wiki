@@ -16,6 +16,7 @@
 
 ## Week 3 - OSPF Vulnerabilities
 * Writeup on potential OSPF vulnerability deployment
+  * [OSPF Vulnerability Analysis](https://github.com/JMUAG/CCC-410ITS-05/wiki/OSPF-Vulnerability-Analysis)
 * Illustrated document containing results
 
 ## Week 4 - Vcenter Implementation
