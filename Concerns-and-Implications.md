@@ -19,8 +19,8 @@ The best way I see this problem being mitigated is by communicating with the lic
 ## Sources
 The following sources go over Open Source legalities such as licensing, patents, and copyrights. The main concern that I wish to research are the legal facets of these applications so that I am able to maximize profit with this learning tool. I want to be able to create a price-point portfolio of this project that examines in depth how much each phase of this project is worth. These sources assist in providing me context on these legal & licensing matters.
 
-Leveque, Francois and Ménière, Yann, Copyright Versus Patents: The Open Source Software Legal Battle. Review of Economic Research on Copyright Issues, Vol. 4, No. 1, pp. 21-46, 2007, Available at SSRN: https://ssrn.com/abstract=997191
+* Leveque, Francois and Ménière, Yann, Copyright Versus Patents: The Open Source Software Legal Battle. Review of Economic Research on Copyright Issues, Vol. 4, No. 1, pp. 21-46, 2007, Available at SSRN: https://ssrn.com/abstract=997191
 
-“Opensource.google.com.” Patents in Open Source, https://google.github.io/opencasebook/patents/#academic-free-license-30. 
+* “Opensource.google.com.” Patents in Open Source, https://google.github.io/opencasebook/patents/#academic-free-license-30. 
 
 
