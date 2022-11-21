@@ -6,6 +6,9 @@
 * Research on Iso Images available for GNS3 DHCP deployment
 * DHCP Implementation for Champlain Campus End Devices
   * [DHCP](https://github.com/JMUAG/CCC-410ITS-05/wiki/DHCP-Config)
+
+![image](https://user-images.githubusercontent.com/17182175/202977596-0d7aae5f-60b9-4274-bd51-35b84c42978a.png)
+
 * Potential NAT Masquerading 
   * [NAT Masquerading](https://github.com/JMUAG/CCC-410ITS-05/wiki/NAT-Masquerading)
 
@@ -13,6 +16,22 @@
 * Expanded illustration of Champlain Campus networks
 * Deeper concentration on segmented networks
 * Additional routing device implementation
+### Vermont, United States
+
+![image](https://user-images.githubusercontent.com/17182175/202978766-9bdcd044-c98f-446e-b17b-3a46fc247ef9.png)
+
+### Montreal, Canada
+
+![image](https://user-images.githubusercontent.com/17182175/202979614-674cc208-6d5b-4704-9b75-196daf13007c.png)
+
+### Dublin, Ireland
+
+![image](https://user-images.githubusercontent.com/17182175/202979866-d14a08c9-02e1-4ffb-920a-5a29d77aaf5f.png)
+
+***
+![image](https://user-images.githubusercontent.com/17182175/202980195-de91af2c-9f38-470f-a01b-ceda7d97e7f2.png)
+
+***
 
 ## Week 3 - OSPF Vulnerabilities
 * Writeup on potential OSPF vulnerability deployment
