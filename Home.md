@@ -16,4 +16,6 @@ This here is where my two top topic ideas as of Fall 22, Week 1. The first optio
 
 ## [Senior Project Board](https://github.com/users/JMUAG/projects/4/views/1) 
 
+## [Weekly Reflection](https://github.com/JMUAG/CCC-410-412-ITS/wiki/Capstone-Implementation-Weekly-Reflection)
+
 ## [Google Drive Wiki](https://drive.google.com/drive/folders/16t_ngNDziPDyDSdm3QPbHUJvpDINb6It)
