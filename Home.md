@@ -14,4 +14,6 @@ This here is where my two top topic ideas as of Fall 22, Week 1. The first optio
 
 ## [Project Board 02](https://github.com/users/JMUAG/projects/3/views/1)
 
+## [Senior Project Board](https://github.com/users/JMUAG/projects/4/views/1) 
+
 ## [Google Drive Wiki](https://drive.google.com/drive/folders/16t_ngNDziPDyDSdm3QPbHUJvpDINb6It)
