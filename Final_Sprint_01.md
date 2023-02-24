@@ -1,8 +1,25 @@
+## Windows Server 2019 & Active Directory PowerShell Automation
+**sconfig > 6 > Download (A)ll necessary updates**
+### Active Directory Domain Services
+* Install-WindowsFeature -name AD-Domain-Services -IncludeManagementTools
+* Install-ADDSForest -DomainName "**Domain Name**.local" > **[Y]**
+**Verify above by using Get-ADDomain**
+* New-ADUser -Name **Account Name** -AccountPassword(Read-Host -AsSecureString AccountPassword) -PassThru | Enable-ADAccount
+### DNS
+* Get-WindowsFeature | where {($_.name -like "DNS")}
+* Install-WindowsFeature DNS -IncludeManagementTools
+* Add-DnsServerPrimaryZone -NetworkID **Network Address**/**CIDR** -ZoneFile "**DNS IP Address**.in-addr.arpa.dns"
+* Add-DnsServerForwarder -IPAddress 8.8.8.8 (google) -PassThru
+** Verify this by utilizing the Test-DnsServer cmdlet**
+* Test-DnsServer -IPAddress **DNS IP Address** -ZoneName "**Domain Name".local"
+### [DNS "A" Record Implementation via Powershell](https://learn.microsoft.com/en-us/powershell/module/dnsserver/add-dnsserverresourcerecorda?view=windowsserver2022-ps)
+### [DNS "PTR" Record Implementation via Powershell](https://learn.microsoft.com/en-us/powershell/module/dnsserver/add-dnsserverresourcerecordptr?view=windowsserver2022-ps)
+
 ## Organizational Unit Interface PowerShell Automation
 ### Organizational Unit Creation
 * $OUName = Read-Host -Prompt "What is the name of the OU you are creating?"
 * New-ADOrganizationalUnit -Name $OUName -ProtectedFromAccidentalDeletion $False
-* redirusr "OU=$OUName,DC=jahseem,DC=local"
+* redirusr "OU=$OUName,DC=**domain name**,DC=local"
 ### Account Creation 
 * $NewUser = Read-Host -Prompt "What name do you want to give to your user?"
 * $NewPass = Read-Host -Prompt "Enter the password you would like (Windows Credential Requirements in Mind)" -AsSecureString
@@ -20,16 +37,3 @@
 **You can add a user to a group using the Add-ADGroupMember cmdlet**
 
 * Add-ADGroupMember -Identity $GroupName -Members $UserName
-
-## Pen Tester Implementation
-### [Choco Packages](https://community.chocolatey.org/) 
-* Utilize whatever OS you want, turn off firewall/defender, lookup exploits in outdated/older versions of software (or the OS itself), 
-* Look for a Proof Of Concept for the exploit - this way you can see it being performed and know what to do. 
-* Finally download the package from [Chocolatey](https://community.chocolatey.org/) and install/run it.
- 
-### [Pen Tester Home Lab Creation](https://drive.google.com/file/d/1skcPHZfD3DC12l3LiQkmBpy0QgU7b370/view?usp=sharing)
-* Utilizes; Vyos, Kali, Centos, and VMware
-### [Metasploit Utilization](https://docs.google.com/document/d/1Y3TNRpBpc6F9zn7sXy27bUag_kde0FNz7deEB_97w1Y/edit)
-* Detailed doc on how to use metasploit on your home lab
-### [Reverse Shells & Weevely Utilization](https://docs.google.com/document/d/1QfJNGt09jWaXWKGwNB0y3TROSL6ElGPrUj2xHO0CTvU/edit)
-* Detailed doc on how reverse shells functions along with an example of one being utilized.
