@@ -40,9 +40,9 @@
 
 ## Week 4 - Vcenter Implementation
 * Hierarchy system put in place for Champlain Networks
-* Active Directory Services 
-* DNS Implementation
 * Site-to-Site VPN
+* IPSEC
+* ISAKMP
 
 ![image](https://user-images.githubusercontent.com/17182175/202980860-8390953d-a910-4eed-8bde-477a12429750.png)
 
