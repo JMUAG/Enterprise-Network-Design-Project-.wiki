@@ -1,6 +1,6 @@
 ## Week 02 Reflection
 ### Progress
-* Was able to map my GNS3 network onto my PC via my Macbook Air
+* Was able to map my GNS3 network onto my PC via my MacBook Air
 * Was able to plan meetings with the client and my supervisor
 * Was able to research GNS3 configs
 
@@ -9,15 +9,19 @@
 
 ## Week 03 Reflection
 ### Progress
-* Was able to
+* Was able to meet with the IT Engineer team lead of the Champlain Leahy Center to get a map out of the Leahy Center network and how it functions.
+* Was able to have a brief meeting with the client to deal with an overview assessment of the Learning Tool
 
+ 
 ### Issues
 
 ## Week 04 Reflection
 ## Progress
-
+* Was able to finalize a working script to automate Organization Unit actions utilizing PowerShell
+* Was able to map out a Subdomain hierarchy for the Active Directory 
 ## Issues
-* Champlain Vcenter authentication incompatible with local GNS3 Server 
+* Champlain Vcenter authentication incompatible with local GNS3 Server - due to the local firewall that is routed into the Champlain Vcenter, y 
+* Windows Server 2016 v.s 2019
 ## Week 05 Reflection
 ## Progress
 * Was able to meet with my supervisor and go over a future plan of action.
@@ -34,4 +38,4 @@
 * Established documentation on Vyos, Kali, and CentOS Home Lab creation for Pen Testing
 ### Issues
 * PC BIOS Misconfiguration - AMD Virtualization
-* QEMU Binaries **QEMU binaries are executable files that run on the QEMU open source machine emulator and virtualizer. QEMU is a type of virtualization software that can be used to run software and operating systems on top of different hardware architectures and operating systems. The QEMU binaries are typically used to run operating systems in a virtual machine environment.**
+* QEMU Binaries: **QEMU binaries are executable files that run on the QEMU open source machine emulator and virtualizer. QEMU is a type of virtualization software that can be used to run software and operating systems on top of different hardware architectures and operating systems. The QEMU binaries are typically used to run operating systems in a virtual machine environment.**
