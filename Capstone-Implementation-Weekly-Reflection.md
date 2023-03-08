@@ -39,3 +39,12 @@
 ### Issues
 * PC BIOS Misconfiguration - AMD Virtualization
 * QEMU Binaries: **QEMU binaries are executable files that run on the QEMU open source machine emulator and virtualizer. QEMU is a type of virtualization software that can be used to run software and operating systems on top of different hardware architectures and operating systems. The QEMU binaries are typically used to run operating systems in a virtual machine environment.**
+
+## Week 07 Reflection
+### Progress
+* Was able to outline a Mach Network Diagram for the Leahy Center
+* Was able to create a manipulation of the Leahy Center network
+* Was able to establish the proper location for the overarching ADDS Server
+### Issues
+* Currently having a hard time authenticating network connections from my VMWare VMs to the GNS3 Network Topology
+* Currently dealing with if the learning tool can be utilized without requiring a large amount of storage to be allocated
