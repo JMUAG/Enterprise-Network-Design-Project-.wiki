@@ -12,6 +12,7 @@
 * Head to **Edit > Preferences > VMware > Advanced Local Settings**
 * Adjust the amount of allocated network interfaces you would like configured on your system
 * This essentially allows for GNS3 to automatically create the necessary Host-only VMnets for you
+
 ![image](https://user-images.githubusercontent.com/17182175/226239101-60934c57-309e-4f7a-82c8-ef5c73bb9fe5.png)
 
 ### Important Takeaways
@@ -19,7 +20,7 @@
 * GNS3 will randomly select an available Host-only VMnet to bridge the VMware virtual machine into the GNS3 topology. VMnet 0 (bridged), VMnet 1 (host-only), and VMnet 8 (NAT) are available in VMware by default, but will not be used by GNS3 for this purpose!
 * It is important that any new Host-Only VMnet created for GNS3 to use have the default DHCP for it disabled
 * By default, VMnets 2 - 7 are Host-only, and have their own local DHCP servers disabled
-* The data of the VMware VMs are stored outside GNS3. This mean a topology using a VMware VM will not be portable on a different computer. If you want a portable topology you will need to use Qemu.
+* The data of the VMware VMs are stored outside GNS3. This essentially means that any network topology utilizing a VMware VM will not be portable on a different computer. If you want a portable topology you will need to use Qemu.
 
 ## Network Topology Integration
 *The following demonstration is for example usage only. Please apply your own network information*
