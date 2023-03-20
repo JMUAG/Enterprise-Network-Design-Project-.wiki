@@ -52,6 +52,21 @@ _**R1**_-
 _**Wireshark is a great troubleshooter for network activity**_
 
 * If the following error occurs **unable to create NIO Ethernet for bridge 'ethernet0.vnet'**, this will stop bridged-connections from enabling which will ultimately impede your VMware > GNS3 network connectivity. To mitigate this issue, make sure Winpcap is installed and running followed by a `sc config npf start= auto`. Reboot your computer after a successful return.
+
+On Linux, make sure the ubridge command has the proper capabilities by inputting the following commands:
+
+`$ which ubridge`
+
+`/usr/local/bin/ubridge`
+
+`$ getcap /usr/local/bin/ubridge`
+
+`/usr/local/bin/ubridge = cap_net_admin,cap_net_raw+ep`
+
+*If the right capabilities aren't set then type the following:*
+
+`sudo setcap cap_net_admin,cap_net_raw=ep /usr/local/bin/ubridge`
+
 * If this error below occurs:
 
 ![image](https://user-images.githubusercontent.com/17182175/226257473-de195d2b-9072-466f-9ee7-fdefd7449b27.png)
