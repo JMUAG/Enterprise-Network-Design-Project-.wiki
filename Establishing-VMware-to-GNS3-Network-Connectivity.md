@@ -1,4 +1,27 @@
+## VMware Implementation
 * Head to **Edit > Preferences > VMware VMs > New**
 
 ![image](https://user-images.githubusercontent.com/17182175/226237112-e7050326-410b-4dc4-a02b-a9efc5950862.png)
 * Select the necessary VM from the provided drop-down menu 
+
+![image](https://user-images.githubusercontent.com/17182175/226237698-e4a433f8-31da-42f7-a92d-36361a1cbc31.png)
+* Head to **Edit > Preferences > VMware VMs > Edit > Network**
+* Check the box that *Allows GNS3 to override a non-custom VMware adapter
+
+![image](https://user-images.githubusercontent.com/17182175/226238272-b1237055-717e-46ce-aa3c-5f23ef722c71.png)
+* Head to **Edit > Preferences > VMware > Advanced Local Settings**
+* Adjust the amount of allocated network interfaces you would like configured on your system
+* This essentially allows for GNS3 to automatically create the necessary Host-only VMnets for you
+![image](https://user-images.githubusercontent.com/17182175/226239101-60934c57-309e-4f7a-82c8-ef5c73bb9fe5.png)
+
+### Important Takeaways
+* On MacOSX, VMware Fusion is used instead of VMware Workstation. The user interface of VMware Fusion is different than VMware Workstations, but it interacts in the same way with GNS3, so the same principles apply.
+* GNS3 will randomly select an available Host-only VMnet to bridge the VMware virtual machine into the GNS3 topology. VMnet 0 (bridged), VMnet 1 (host-only), and VMnet 8 (NAT) are available in VMware by default, but will not be used by GNS3 for this purpose!
+* It is important that any new Host-Only VMnet created for GNS3 to use have the default DHCP for it disabled
+* By default, VMnets 2 - 7 are Host-only, and have their own local DHCP servers disabled
+* The data of the VMware VMs are stored outside GNS3. This mean a topology using a VMware VM will not be portable on a different computer. If you want a portable topology you will need to use Qemu.
+
+## Network Topology Integration
+*The following demonstration is for example usage only. Please apply your own network information*
+* Select your newly created virtual machine and drag it into your topology
+* After selecting the *connector icon*, click the interface and then select another device in the topology to connect the interface to. In this example Ethernet 0 on WindowsServer2019 was selected and the link was joined to the FastEthernet0/0 interface of R1:
