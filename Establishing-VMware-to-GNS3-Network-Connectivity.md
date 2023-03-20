@@ -24,4 +24,25 @@
 ## Network Topology Integration
 *The following demonstration is for example usage only. Please apply your own network information*
 * Select your newly created virtual machine and drag it into your topology
-* After selecting the *connector icon*, click the interface and then select another device in the topology to connect the interface to. In this example Ethernet 0 on WindowsServer2019 was selected and the link was joined to the FastEthernet0/0 interface of R1:
+* After selecting the *connector icon*-
+![image](https://user-images.githubusercontent.com/17182175/226248231-ca5fc9e5-e2fd-4b63-b114-73e14cac4d40.png)
+, click the interface and then select another device in the topology to connect the interface to. In this example Ethernet 0 on WindowsServer2019 was selected and the link was joined to the FastEthernet0/0 interface of R1:
+![image](https://user-images.githubusercontent.com/17182175/226248159-2f5c177a-cf32-4606-95e6-fcb99ebfae39.png)
+
+* Configure R1 to have the necessary network address 
+![image](https://user-images.githubusercontent.com/17182175/226247702-2c5ad9b9-8978-4036-a767-a90ed8df0e88.png)
+
+* Configure your VM instance to have a network address viable for connection with your network topology
+![image](https://user-images.githubusercontent.com/17182175/226248853-9b457c46-6bf7-4e2b-8084-5f8f5e3f7df4.png)
+* You should now be able to ping between your two instances
+
+VM-
+![image](https://user-images.githubusercontent.com/17182175/226252556-111898dc-5a5b-404c-afd8-ee7050230af1.png)
+
+### Troubleshooting
+* If the following error occurs **unable to create NIO Ethernet for bridge 'ethernet0.vnet'**, this will stop bridged-connections from enabling which will ultimately impede your VMware > GNS3 network connectivity. To mitigate this issue, make sure Winpcap is installed and running followed by a `sc config npf start= auto`. Reboot your computer after a successful return.
+* If this error below occurs 
+
+![image](https://user-images.githubusercontent.com/17182175/226257473-de195d2b-9072-466f-9ee7-fdefd7449b27.png)
+It
+
