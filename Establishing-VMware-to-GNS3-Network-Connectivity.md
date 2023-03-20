@@ -36,13 +36,34 @@
 ![image](https://user-images.githubusercontent.com/17182175/226248853-9b457c46-6bf7-4e2b-8084-5f8f5e3f7df4.png)
 * You should now be able to ping between your two instances
 
-VM-
+_**VM**_-
 ![image](https://user-images.githubusercontent.com/17182175/226252556-111898dc-5a5b-404c-afd8-ee7050230af1.png)
 
-### Troubleshooting
+_**R1**_-
+![image](https://user-images.githubusercontent.com/17182175/226265038-bd0d01ca-d080-46ee-b7e7-a4dbe4c1b2e0.png)
+
+### Tip
+* When implementing such connections, it is helpful to have other routed devices within the network to allow there to be multiple-available testing capabilities.
+
+![image](https://user-images.githubusercontent.com/17182175/226264301-838feb12-4b3e-49bd-bf76-0cff60d37b7d.png)
+
+## Troubleshooting
+_**Wireshark is a great troubleshooter for network activity**_
+
 * If the following error occurs **unable to create NIO Ethernet for bridge 'ethernet0.vnet'**, this will stop bridged-connections from enabling which will ultimately impede your VMware > GNS3 network connectivity. To mitigate this issue, make sure Winpcap is installed and running followed by a `sc config npf start= auto`. Reboot your computer after a successful return.
-* If this error below occurs 
+* If this error below occurs:
 
 ![image](https://user-images.githubusercontent.com/17182175/226257473-de195d2b-9072-466f-9ee7-fdefd7449b27.png)
-It
+
+It essentially means that there are network configuration rules that have been changed in your MacOSX Firewall/Windows Defender Firewall due to an update or installation. Turn on the *system notification* setting when your firewall blocks something. This is significant because a Windows Security Update will revert any personal changes you have made to the windows firewall and you will need to fix it again.
+
+
+
+* If you receive an ICMP timeout error:
+
+![image](https://user-images.githubusercontent.com/17182175/226263381-68fd031a-f3a4-4427-80b2-7a1febf30d36.png)
+ 
+This is going to be caused by the default firewall settings presented in the VM. It is important to adjust the Windows Defender Firewall rules so that all established connections can be routed effectively without interruption. Be mindful when altering any Windows Defender Firewall rules due to the external implications that may arise.
+
+
 
