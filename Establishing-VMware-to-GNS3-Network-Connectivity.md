@@ -81,5 +81,8 @@ It essentially means that there are network configuration rules that have been c
  
 This is going to be caused by the default firewall settings presented in the VM. It is important to adjust the Windows Defender Firewall rules so that all established connections can be routed effectively without interruption. Be mindful when altering any Windows Defender Firewall rules due to the external implications that may arise.
 
+**Utilize the following documentation to workaround Windows Defender Firewall antics mentioned above**
+* **[ICMP Group Policy Integration](https://github.com/JMUAG/Senior-Capstone-Project/wiki/Group-Policy---Inbound-Rule-Implementation)**
+
 
 
