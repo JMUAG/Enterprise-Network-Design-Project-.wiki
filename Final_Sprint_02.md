@@ -1,6 +1,9 @@
 ## GNS3 & VMware Integration
 * The following documentation details how to create a Vmware Virtual Machine and how to successfully integrate it into your GNS3 network topology.
-### **[GNS3 & VMware Integration](https://github.com/JMUAG/Senior-Capstone-Project/wiki/Establishing-VMware-to-GNS3-Network-Connectivity)**  
+### **[GNS3 & VMware Integration](https://github.com/JMUAG/Senior-Capstone-Project/wiki/Establishing-VMware-to-GNS3-Network-Connectivity)**
+### LC Integration
+![image](https://user-images.githubusercontent.com/17182175/226455627-2f94a645-f94e-41be-bdda-2d0c8506f3d4.png)
+  
 ## Pen Tester Implementation
 ### [Choco Packages](https://community.chocolatey.org/) 
 * Utilize whatever OS you want, turn off firewall/defender, lookup exploits in outdated/older versions of software (or the OS itself), 
