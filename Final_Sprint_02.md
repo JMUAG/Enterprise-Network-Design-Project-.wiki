@@ -1,5 +1,6 @@
-## [GNS3 & VMware Integration](https://github.com/JMUAG/Senior-Capstone-Project/wiki/Establishing-VMware-to-GNS3-Network-Connectivity)
-
+## GNS3 & VMware Integration
+* The following documentation details how to create a Vmware Virtual Machine and how to successfully integrate it into your GNS3 network topology.
+### **[GNS3 & VMware Integration](https://github.com/JMUAG/Senior-Capstone-Project/wiki/Establishing-VMware-to-GNS3-Network-Connectivity)**  
 ## Pen Tester Implementation
 ### [Choco Packages](https://community.chocolatey.org/) 
 * Utilize whatever OS you want, turn off firewall/defender, lookup exploits in outdated/older versions of software (or the OS itself), 
@@ -10,6 +11,6 @@
 * **[Demo Video](https://drive.google.com/file/d/1skcPHZfD3DC12l3LiQkmBpy0QgU7b370/view?usp=sharing)**
 * Utilizes; Vyos, Kali, Centos, and VMware
 ### [Metasploit Utilization](https://docs.google.com/document/d/1Y3TNRpBpc6F9zn7sXy27bUag_kde0FNz7deEB_97w1Y/edit)
-* Detailed doc on how to use metasploit on your home lab
+* Detailed document on how to use metasploit on your home lab
 ### [Reverse Shells & Weevely Utilization](https://docs.google.com/document/d/1QfJNGt09jWaXWKGwNB0y3TROSL6ElGPrUj2xHO0CTvU/edit)
-* Detailed doc on how reverse shells functions along with an example of one being utilized.
+* Detailed document on how reverse shells functions along with an example of one being utilized.
