@@ -4,10 +4,11 @@
 This here is where my two top topic ideas as of Fall 22, Week 1. The first option is going to be the front runner for my capstone due to the fact that I am passionate in creating a networking backbone and building upon it by utilizing facets of system administration and cybersecurity. The second option is going to be more of a backup if the initialization process of option 1 fails to succeed.
 
 
-## [Design Project 1 - Milestone](https://github.com/JMUAG/CCC-410ITS-05/wiki/Milestone-1)
+
 ## [Abstract - Problem - Purpose](https://github.com/JMUAG/Senior-Capstone-Project/wiki/Abstract---Problem---Purpose)
 
 ## [GNS3???](https://github.com/JMUAG/Senior-Capstone-Project/wiki/GNS3%3F)
+## [Design Project 1 - Milestone](https://github.com/JMUAG/CCC-410ITS-05/wiki/Milestone-1)
 
 ## [Concerns and Implications](https://github.com/JMUAG/CCC-410ITS-05/wiki/Concerns-and-Implications)
 
