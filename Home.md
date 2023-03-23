@@ -5,6 +5,7 @@ This here is where my two top topic ideas as of Fall 22, Week 1. The first optio
 
 
 ## [Design Project 1 - Milestone](https://github.com/JMUAG/CCC-410ITS-05/wiki/Milestone-1)
+## [Abstract - Problem - Purpose](https://github.com/JMUAG/Senior-Capstone-Project/wiki/Abstract---Problem---Purpose)
 
 ## [GNS3???](https://github.com/JMUAG/Senior-Capstone-Project/wiki/GNS3%3F)
 
