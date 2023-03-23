@@ -1,26 +1,77 @@
 ## Health and Safety Concerns
 
 Security Safety - Although GNS3 offers a multitude of benefits for up and coming network designers, there are also some flaws incorporated into the system as well. One of the bigger concerns that arise with GNS3 involves the implementation process - in order to utilize routers and switches on the application, it is necessary to install these components yourself. This wouldn’t be an issue if GNS3 had a certified page that allowed these components to be easily accessible but unfortunately don’t. Requiring the user to download ISO images from third-party websites not only puts the utilized application at risk, but it also endangers the host system. This is also an issue because the GNS3 application would have to be integrated into the Champlain Network when utilized for teaching purposes. Jing Nie & Xue Ling Dai touch on the vulnerability nowadays when it comes to university data centralization and claim that “Because of the weakness of information security technology and the drive of interests, the websites of universities and colleges have become an important target for the hackers” (J. Nie & X. Dai, 2016). As the number of malware and data threats exponentially increases, it is significant for the client and myself to be aware of the malicious threats or vulnerabilities that compromise safety.
+
 ## Mitigation 
+
 I believe a successful mitigation to this method is going to be implementing a Malicious Url Protector (MUP) with protection from; malicious attachments, impersonation, ransomware, spear-phishing and other advanced threats, as well as protection from viruses, spam and malware. Rohit Bharadwaj and others wrote an interesting article on not just the more prevalent malicious urls that can exist in today's age, but it also provided a step by step of how to implement such a method while utilizing the CLI.
-## References
-This first source discusses the importance of institutions along with technological data centralization and network security while the other source handles more of the mitigating implications that arise from those issues. Both of these sources were utilized in International Technology Conferences of recent years which verified the validity and reliability of these articles.
-
-* J. Nie and X. Dai, "On the Information Security Issue in the Information Construction Process of Colleges and Universities," in 2016 12th International Conference on Computational Intelligence and Security (CIS), Wuxi, China, 2016 pp. 582-585.
-
-* R. Bharadwaj, A. Bhatia, L. Chhibbar, K. Tiwari and A. Agrawal, "Is this URL Safe: Detection of Malicious URLs Using Global Vector for Word Representation," in 2022 International Conference on Information Networking (ICOIN), Jeju-si, Korea, Republic of, 2022 pp. 486-491.
 
 ## Legal Concerns & Implications
+
 Lawsuit - As a part of my capstone project, I want to be able to comprehend the value of my work in a way so that I can sell my finished project to Champlain College. One of the major concerns that arise is the legality of this concept. Most of the work and implementation is established on GNS3 while other aspects are utilized by Vcenter & Vmware. GNS3 is an open source software which gives it the potential to be profitable but due to my utilization & illustration of the Champlain network, the rights aren’t fully reserved for my usage. I am also submitting this project as an assignment which subliminally gives Champlain the rights to my design post-submission due to my lack of application ownership.
 
 ## Mitigation
+
 The best way I see this problem being mitigated is by communicating with the licensing team of GNS3 to see what consumer options are available with project design. It will also be necessary for me to reach out to the Champlain Vcenter Administrators to see what copyrights and/or licensing issues may arise after publication. My leverage on the matter is my implementation of the new learning tool along with me completing a large amount of busy work for the school. My leverage is also illustrated through my development of a learning tool that is applicable to all facets of the Champlain College Cybersecurity & Computer Networking major.
 
-## Sources
-The following sources go over Open Source legalities such as licensing, patents, and copyrights. The main concern that I wish to research are the legal facets of these applications so that I am able to maximize profit with this learning tool. I want to be able to create a price-point portfolio of this project that examines in depth how much each phase of this project is worth. These sources assist in providing me context on these legal & licensing matters.
+## Environmental
 
-* Leveque, Francois and Ménière, Yann, Copyright Versus Patents: The Open Source Software Legal Battle. Review of Economic Research on Copyright Issues, Vol. 4, No. 1, pp. 21-46, 2007, Available at SSRN: https://ssrn.com/abstract=997191
+* Power Consumption: GNS3 is a virtual network simulator, meaning it runs on a computer and therefore consumes power. This can be a concern for those with limited power resources. 
+* Heat Generation: GNS3 can generate a lot of heat, which can be a problem in confined spaces. 
+* Memory Requirements: GNS3 requires a lot of RAM and CPU resources. This can be a problem for those with limited resources. 
+* Network Bandwidth: GNS3 can consume a lot of network bandwidth, which can be a problem for those with limited bandwidth.
 
-* “Opensource.google.com.” Patents in Open Source, https://google.github.io/opencasebook/patents/#academic-free-license-30. 
+## Mitigation
+
+* Use virtualization technology to reduce the environmental impact of GNS3. This includes using virtual machines, containers, and cloud-based solutions to reduce the amount of physical hardware needed. 
+* Use energy-efficient hardware when possible. This includes using low-power CPUs, low-power network cards, and other energy-efficient components. 
+* Utilize power management features in GNS3 to reduce the amount of power consumed. 
+* Utilize cooling solutions such as fans and air conditioning units to reduce the amount of heat generated by the GNS3 environment. 
+* Utilize proper ventilation and air flow to ensure that the GNS3 environment does not become too hot.
+
+## Social and Cultural
+
+GNS3 is a powerful network simulation tool that can be used to simulate complex networking scenarios. As such, it can be used to simulate a wide variety of social and cultural contexts. For example, GNS3 can be used to simulate the effects of different network architectures on the spread of information, the impact of different levels of access to technology, or the effects of different levels of censorship. GNS3 can also be used to simulate the effects of different levels of security on a network, or the impact of different levels of privacy on user behavior. 
+
+In addition, GNS3 can be used to simulate the effects of different cultural norms and values on user behavior. For example, GNS3 can be used to simulate the effects of different cultural attitudes towards technology, or the impact of different levels of social acceptance of certain technologies. Finally, GNS3 can be used to simulate the effects of different levels of economic development on user behavior. For example, GNS3 can be used to simulate the effects of different levels of economic resources on user access to technology, or the impact of different levels of economic inequality  on user behavior.
+
+## Mitigation
+
+* Ensure that all users of GNS3 understand the importance of respecting the privacy and security of others. 
+* Educate users on the potential risks of using GNS3, such as data leakage or malicious code injection. 
+* Establish clear policies and guidelines for the use of GNS3, and ensure that users are aware of and comply with them. 
+* Ensure that the GNS3 environment is secure, and that all users are authenticated and authorized to use the system. 
+* Monitor the use of GNS3 to detect any suspicious activity or unauthorized access.
+
+Economic
+
+The main economic constraint of GNS3 is the cost of the hardware needed to run the software. GNS3 requires a powerful computer with a lot of RAM and processing power to run the virtual machines. This can be a costly investment for some users. Additionally, GNS3 requires a valid license for each virtual machine that is used, which can add to the cost. Finally, GNS3 is not a free software and requires a yearly subscription fee to use the latest version.
+
+## Mitigation
+
+* Utilize cost-effective solutions: GNS3 can be used for free, so it is important to take advantage of the free version of the software as much as possible. This will help to reduce costs associated with the use of GNS3. 
+* Utilize cloud-based solutions: GNS3 can be used in the cloud, which can help to reduce costs associated with hardware and software. 
+* Utilize open source solutions: GNS3 is open source, so it is important to take advantage of the open source solutions available for GNS3. This will help to reduce costs associated with proprietary solutions. 
+* Utilize virtualization: GNS3 can be used in a virtualized environment, which can help to reduce costs associated with hardware and software.
+
+## Ethical 
+
+In terms of ethical implications, GNS3 can be used to simulate networks and test out new configurations. This can be used to gain unauthorized access to networks or to disrupt services. Therefore, users must be aware of the potential risks and take appropriate measures to ensure that their networks remain secure. Additionally, GNS3 should not be used to gain access to networks or services that the user does not have permission to access.
+
+## Mitigation
+
+* Ensure that all users of GNS3 are aware of the legal and ethical implications of using the software. 
+* Ensure that all users of GNS3 are aware of the potential risks of using the software, such as the potential for unauthorized access to networks. 
+* Educate users on the proper use of GNS3 and how to secure their networks. 
+* Establish policies and procedures for using GNS3, including the use of authentication and encryption. 
+* Monitor the use of GNS3 to ensure that users are adhering to the policies and procedures. 
+* Regularly update GNS3 to ensure that the latest security patches are applied.
+
+# Conclusion
+
+Champlain College excels at preparing Computer Networking & Cybersecurity students for the industry by going over a multitude of Computer Networking & Cybersecurity fields that students may encounter in the future. With that being said, there are still many students out there that struggle with connecting concepts and understanding the importance of these strategies. Even taking a look at the educational tools that Champlain currently offers, it can be argued that some of these teaching methods can be outdated and contain faulty or ‘glitchy’ software within them. Ultimately, the purpose of my capstone is to not only offer a new learning tool to the Champlain curriculum, but to also allow students to obtain a new learning experience by having the chance to work coherently with the premier topics of the major.
+
+## [References](https://github.com/JMUAG/Senior-Capstone-Project/wiki/References)
+
 
 
