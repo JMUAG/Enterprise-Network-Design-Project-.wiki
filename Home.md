@@ -15,6 +15,8 @@ This here is where my two top topic ideas as of Fall 22, Week 1. The first optio
 
 ## [Design Project - Milestone 02](https://github.com/JMUAG/CCC-410ITS-05/wiki/Milestone-2)
 
+## [Configurations](https://github.com/JMUAG/Senior-Capstone-Project/wiki/Configurations)
+
 ## [Network Design](https://github.com/JMUAG/Senior-Capstone-Project/wiki/Network-Design)
 
 ## [Project Board 01](https://github.com/users/JMUAG/projects/1/views/2)
