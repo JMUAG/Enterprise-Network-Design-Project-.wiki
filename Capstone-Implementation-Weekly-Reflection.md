@@ -20,7 +20,7 @@
 * Was able to finalize a working script to automate Organization Unit actions utilizing PowerShell
 * Was able to map out a Subdomain hierarchy for the Active Directory 
 ## Issues
-* Champlain Vcenter authentication incompatible with local GNS3 Server - due to the local firewall that is routed into the Champlain Vcenter, y 
+* Champlain Vcenter authentication incompatible with local GNS3 Server - due to the local firewall that is routed into the Champlain Vcenter.
 * Windows Server 2016 v.s 2019
 ## Week 05 Reflection
 ## Progress
@@ -48,3 +48,38 @@
 ### Issues
 * Currently having a hard time authenticating network connections from my VMWare VMs to the GNS3 Network Topology
 * Currently dealing with if the learning tool can be utilized without requiring a large amount of storage to be allocated
+
+## Week 08 Reflection
+### Progress
+* Was able to troubleshoot GNS3 network topology to allow Virtual Adapter connections
+* Was able to integrate Virtual Network connectivity on the interface level
+### Issues
+* Hard time dealing with end-device mapping and where it will be located specifically
+* Difficulty trying to allocate where/how different jump boxes will be utilized within the network topology
+
+## Week 09 Reflection
+### Progress
+The main focus for this week was to get the majority of work performed on this capstone to be presentable for others to see in a slideshow format. Was able to accomplish this by adding onto/putting the finishing touches on my previous slideshow while taking a closer look at how I can go about presenting this in a neater fashion. I plan on giving my first presentation at the ITS Conference.
+## Issues
+* Faced troubleshooting issues within the LC network that limited the ability/need for a illustrated demo video.
+* Dealt with outlining issues when discussing ultimate goals we want achieved from our end devices along with SYS Admin protocols (DNS, DHCP, etc.)
+
+## Week 10 Reflection
+### Progress
+
+### Issues
+
+## Week 11 Reflection
+### Progress
+
+### Issues
+
+## Week 12 Reflection
+### Progress
+
+### Issues
+
+## Week 13 Reflection
+### Progress
+
+### Issues
