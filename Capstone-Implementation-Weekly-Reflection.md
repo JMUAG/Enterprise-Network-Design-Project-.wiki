@@ -82,6 +82,7 @@ The main focus for this week was to get the majority of work performed on this c
 ### Issues
 * Have to work more on presenting ideas in chronological order when presenting capstone
 * Have to work on providing more context on concepts/applications that may be new to individuals (e.g. full GNS3 capabilities, multitude of learning opportunities, etc.)
+* Currently encountering storage limitations for adding extra devices within the instance
 
 ## Week 12 Reflection
 ### Progress
@@ -91,6 +92,7 @@ The main focus for this week was to get the majority of work performed on this c
 ### Issues
 * Currently dealing with troubleshooting issues involving GNS3 deployment via my ESXi hypervisor
 * Necessary to neaten up details pertaining to a future class for the capstone project for students to be more interested in the capabilities facets of the project
+
 
 ## Week 13 Reflection
 ### Progress
