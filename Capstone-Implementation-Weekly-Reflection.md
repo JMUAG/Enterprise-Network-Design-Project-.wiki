@@ -66,20 +66,37 @@ The main focus for this week was to get the majority of work performed on this c
 
 ## Week 10 Reflection
 ### Progress
-
+* Was able to successfully present my project at the ITS Conference
+* Created a future outline for the project that involves potential ESXi host integration 
+* Established final implementations that I would like to see configured in my final sprint.
+* Resolved most of the issues that constrained ultimate achievable goals
 ### Issues
+* Went over a few facets of my presentation that requires further explanation
+* Analyzed the presentation for ideas that are not expanded on with enough detail
 
 ## Week 11 Reflection
 ### Progress
-
+* Began the step-by-step implementation of a PowerCLI Module on the network
+* Began research for ESXi integration utilizing GNS3
+* Started to present in front of smaller audiences to build more confidence and fluidity with my work.
 ### Issues
+* Have to work more on presenting ideas in chronological order when presenting capstone
+* Have to work on providing more context on concepts/applications that may be new to individuals (e.g. full GNS3 capabilities, multitude of learning opportunities, etc.)
 
 ## Week 12 Reflection
 ### Progress
-
+* Was able to include documentation for setting up an Ansible Playbook 
+* Was able to include greater documentation that involves PowerCLI Module
+* Was able to present in front of smaller crowds for my targeted audience 
 ### Issues
+* Currently dealing with troubleshooting issues involving GNS3 deployment via my ESXi hypervisor
+* Necessary to neaten up details pertaining to a future class for the capstone project for students to be more interested in the capabilities facets of the project
 
 ## Week 13 Reflection
 ### Progress
-
+* Developed financial analysis structure for what infrastructure configuration may look like/ cost.
+* Implemented more Ansible automation that allows users to seamlessly configure Windows along with VyOS boxes
+* Implemented greater depth for the PowerCLI module documentation for future Vcenter implementation.
 ### Issues
+* Unable to implement every specific facet from our planned goals from the beginning of the semester
+* Still working on incorporating more QEMU Binaries to allow for seamless transition of VMs 
